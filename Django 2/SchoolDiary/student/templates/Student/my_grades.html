@@ -1,0 +1,12 @@
+{% extends 'student/base.html' %}
+
+{% block title %}My Grades{% endblock %}
+
+{% block content %}
+<h1>My Grades</h1>
+<ul>
+    {% for grade in grades %}
+    <li>{{ grade.subject }}: {{ grade.grade }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
